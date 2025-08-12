@@ -3,7 +3,7 @@ class program
 {
     public static void Main(string[] args)
     {
-        Console.WriteLine("enter your book title:");
+        Console.WriteLine("provide your book title:");
         string ti = Console.ReadLine();
         Console.WriteLine("enter author name:");
         string au = Console.ReadLine();
